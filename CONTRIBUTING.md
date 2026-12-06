@@ -82,7 +82,7 @@ cd repo-name
 git remote add upstream https://github.com/a11yhood/repo-name.git
 ```
 
-4. Follow the [Setup Guide](./docs/setup/SETUP.md) to get your local environment running.
+4. Follow the [Setup Guide](./docs/SETUP.md) to get your local environment running.
 
 ### Branching
 

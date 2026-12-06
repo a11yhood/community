@@ -1,6 +1,6 @@
 # Development Guide
 
-This guide covers development standards for working with A11yhood. It currently focuses only on the frontend, the backend is still a TODO item. Testing and data model information also still needs to be added. If you haven't set up your local environment yet, start with the [Setup Guide](./docs/setup/SETUP.md).
+This guide covers development standards for working with A11yhood. It currently focuses only on the frontend, the backend is still a TODO item. Testing and data model information also still needs to be added. If you haven't set up your local environment yet, start with the [Setup Guide](./docs/SETUP.md).
 
 ---
 
